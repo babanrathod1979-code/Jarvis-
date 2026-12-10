@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. Home & Systems Console",
+  "description": "Voice-enabled AI command console for smart home control, schedule management, local hardware diagnostics, and offline privacy operation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
